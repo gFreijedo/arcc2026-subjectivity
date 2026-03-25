@@ -1,4 +1,4 @@
-# Annotated Reddit Conversation Corpus (ARCC) – Anonymous Submission
+# Annotated Reddit Conversation Corpus (ARCC)
 
 ## Overview
 
